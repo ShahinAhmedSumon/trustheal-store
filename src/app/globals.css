@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #071A14;
+  --bg-card: #0D261E;
+  --accent-emerald: #10B981;
+  --accent-gold: #E5C158;
+}
+
+body {
+  background-color: #071A14;
+  color: #F8FAFC;
+  font-family: var(--font-hind-siliguri), system-ui, -apple-system, sans-serif;
+}
+
+.glass-card {
+  background: rgba(13, 38, 30, 0.72);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(229, 193, 88, 0.14);
+}
+
+.glass-card-hover {
+  transition: all 0.25s ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(16, 185, 129, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+}
+
+.gold-btn {
+  background: linear-gradient(135deg, #E5C158 0%, #C89B3C 100%);
+  color: #071A14;
+}
+
+.gold-btn:hover {
+  filter: brightness(1.06);
+}
+
+.hero-glow {
+  background:
+    radial-gradient(circle at 75% 42%, rgba(16, 185, 129, 0.18), transparent 48%),
+    radial-gradient(circle at 18% 58%, rgba(229, 193, 88, 0.12), transparent 46%),
+    #071A14;
+}
